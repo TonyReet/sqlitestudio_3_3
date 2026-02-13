@@ -1,0 +1,10 @@
+{
+    "type":          "DbPlugin",
+    "title":         "Android SQLite",
+    "description":   "Provides support for remote SQLite databases on Android devices.",
+    "version":       10200,
+    "author":        "SalSoft",
+    "minAppVersion": 30300,
+    "gui":           true,
+    "loadByDefault": false
+}

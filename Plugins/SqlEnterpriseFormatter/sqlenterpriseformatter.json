@@ -1,0 +1,7 @@
+{
+    "type":        "CodeFormatterPlugin",
+    "title":       "SQL Enterprise",
+    "description": "Advanced SQL formatter.",
+    "version":     10007,
+    "author":      "SalSoft"
+}
